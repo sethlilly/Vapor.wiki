@@ -1,3 +1,2 @@
-#### v1.4 - _TBD_
-There are updates planned for Vapor to bring support for features introduced through new versions of Ghost  through 0.4.1. However, I am unsure of the timing on these updates. They will occur in the near future, but I can't be certain of a date just yet.
-
+#### v2.0.0
+The next release of Vapor will be 2.0.0 and it will be a major refactor. It will add support for Ghost features released since the last update as well as some features and patches requested by Vapor fans. Thank you for using this theme. The outpouring of gratitude since its release has been unexpected and pleasant. I look forward to giving you 2.0.0 soon.
